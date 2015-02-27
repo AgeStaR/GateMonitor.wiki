@@ -4,3 +4,6 @@ In our time, there are systems that needed to be in control everytime. GateMonit
 
 The following links provide more information about GateMonitor, see above:
 * [Pursopes and features](https://github.com/AgeStaR/GateMonitor/wiki/Purposes-and-features)
+* [Install](https://github.com/AgeStaR/GateMonitor/wiki/Install)
+* [What we do now?](https://github.com/AgeStaR/GateMonitor/wiki/What-we-do-now%3F)
+* [Documentation](https://github.com/AgeStaR/GateMonitor/wiki/Documentation)
