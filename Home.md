@@ -1,1 +1,2 @@
 #What is GateMonitor?
+In our time, there are systems that needed to be in control everytime. GateMonitor is a system designed to control people passing entry points(EP). GateMonitor does this by receiving messages from EP hangling on special server, and then show its on monitor panel dynamically.
