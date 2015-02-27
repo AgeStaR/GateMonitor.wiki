@@ -2,5 +2,5 @@
 #What is GateMonitor?
 In our time, there are systems that needed to be in control everytime. GateMonitor is a system designed to control people passing entry points(EP). GateMonitor does this by receiving messages from EP hangling on special server, and then show its on monitor panel dynamically.GM allow you react immediately on any action, which happens on your EP, Do system more reliable, use GateMonitor!
 
-The following links provide more information about GateMonitor, see above: 
-[Pursopes and features](https://github.com/AgeStaR/GateMonitor/wiki/Purposes-and-features)
+The following links provide more information about GateMonitor, see above:
+* [Pursopes and features](https://github.com/AgeStaR/GateMonitor/wiki/Purposes-and-features)
