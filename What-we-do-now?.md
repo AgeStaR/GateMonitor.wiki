@@ -12,5 +12,5 @@
 
 
 ***
-
+Please, send your feedback to developer here soni1993@mail.ru
 
