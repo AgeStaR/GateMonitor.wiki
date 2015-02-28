@@ -4,6 +4,7 @@
 * Root or sudo access to the install machine.
 * Python 2.6+ (needed if installing OpsCenter).
 * Latest version of Oracle Java SE Runtime Environment (JRE) 8. See Installing Oracle JRE on Debian or Ubuntu Systems.
+
 ### Steps to Install GateMonitor
 
 Check which version of Java is installed by running the following command in a terminal window:
