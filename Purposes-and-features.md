@@ -1,1 +1,1 @@
-Purposes and features
+## GateMonitor is aimed to 
