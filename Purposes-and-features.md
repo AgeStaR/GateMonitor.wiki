@@ -4,5 +4,5 @@
 
 ## Features
 * UI where you can see in real time people passing your entry points.
-* User-friendly user interface.
+* User-friendly interface.
 * Push notification on your android smart phine in case of unexpected situation.    
