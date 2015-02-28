@@ -3,6 +3,7 @@
 2. Java EE Server Backend for handling request from module
 3. AngularJS frontend with  UI and D3 js.
 4. Android application.
+
 ### Current state is:
 1. In progress.
 2. Implemented
