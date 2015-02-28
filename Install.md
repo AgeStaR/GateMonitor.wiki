@@ -17,7 +17,9 @@ Add the repository key to your aptitude trusted keys.
 $ _curl -L http://debian.project.com/debian/repo_key | sudo apt-key add -_
 
 Update deb repository:
+
 $ _sudo apt-get update_
 
 Intall GateMonitor:
+
 $ _sudo apt-get install GateMonitor_
