@@ -10,7 +10,7 @@ Check which version of Java is installed by running the following command in a t
 java -version
 Add the Our Community repository to the aptitude repository source list file (/etc/apt/sources.list).
 
-_deb http://debian.datastax.com/community stable main_
+_deb http://debian.project.com/community stable main_
 
 Add the repository key to your aptitude trusted keys.
 
