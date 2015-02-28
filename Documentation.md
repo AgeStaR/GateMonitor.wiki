@@ -3,6 +3,7 @@
 * the first layer is the REST support implemented with Jersey, has the role of a facade and delegates the logic to the business layer
 * the business layer is where the logic happens
 * the data access layer is where the communcation with the pesistence storage takes place
+
 ### Jersey
 The Jersey RESTful Web Services framework is open source, production quality, framework for developing RESTful Web Services in Java that provides support for JAX-RS APIs and serves as a JAX-RS (JSR 311 & JSR 339) Reference Implementation.
 
