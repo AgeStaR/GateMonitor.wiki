@@ -17,6 +17,7 @@ Hibernate an open source Java persistence framework project. Perform powerful ob
 WebSocket is a protocol which allows for communication between the client and the server/endpoint using a single TCP connection. Sounds a bit like http doesn’t it? The advantage WebSocket has over HTTP is that the protocol is full-duplex (allows for simultaneous two-way communcation) and it’s header is much smaller than that of a HTTP header, allowing for more efficient communcation even over small packets of data.
 
 ## AngularJS frontend
+AngularJS is a structural framework for dynamic web apps. It lets you use HTML as your template language and lets you extend HTML's syntax to express your application's components clearly and succinctly. Angular's data binding and dependency injection eliminate much of the code you would otherwise have to write. And it all happens within the browser, making it an ideal partner with any server technology.
 ![](https://mscblogs.blob.core.windows.net/media/dwahlin/Media/image_71B7CFB7.png)
 
 ## С# Module
