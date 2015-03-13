@@ -14,7 +14,7 @@ _deb http://debian.project.com/community stable main_
 
 Add the repository key to your aptitude trusted keys.
 
-$ _curl -L http://debian.project.com/debian/repo_key | sudo apt-key add -_
+$ _curl -L "http://debian.project.com/debian/repo_key" | sudo apt-key add -_
 
 Update deb repository:
 
