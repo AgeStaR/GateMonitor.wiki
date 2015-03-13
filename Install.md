@@ -1,6 +1,6 @@
 ## Install using APT repositories on Debian and Ubuntu.
 ### Prerequisites
-* Advanced Package Tool is installed.
+* [Advanced Package Tool](https://ru.wikipedia.org/wiki/Advanced_Packaging_Tool) is installed.
 * Root or sudo access to the install machine.
 * Latest version of Oracle Java SE Runtime Environment (JRE) 8. See Installing Oracle [JRE](https://ru.wikipedia.org/wiki/Java_Runtime_Environment) on Debian or Ubuntu Systems.
 
