@@ -11,7 +11,7 @@ The Jersey RESTful Web Services framework is open source, production quality, fr
 The Spring Framework provides a comprehensive programming and configuration model for modern Java-based enterprise applications - on any kind of deployment platform.
 
 ### Hibernate
-Hibernate an open source Java persistence framework project. Perform powerful object relational mapping and query databases using HQL and SQL.
+Hibernate an open source Java persistence framework project. Perform powerful object relational mapping and query databases using [HQL](http://www.tutorialspoint.com/hibernate/hibernate_query_language.htm) and SQL.
 
 ### WebSocket
 WebSocket is a protocol which allows for communication between the client and the server/endpoint using a single TCP connection. Sounds a bit like http doesn’t it? The advantage WebSocket has over HTTP is that the protocol is full-duplex (allows for simultaneous two-way communcation) and it’s header is much smaller than that of a HTTP header, allowing for more efficient communcation even over small packets of data.
