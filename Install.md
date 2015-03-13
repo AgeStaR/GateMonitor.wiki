@@ -1,4 +1,4 @@
-## Install using APT repositories on Debian and Ubuntu.
+## Install using APT repositories on [Debian](https://www.debian.org/) and [Ubuntu](http://www.ubuntu.com/).
 ### Prerequisites
 * [Advanced Package Tool](https://ru.wikipedia.org/wiki/Advanced_Packaging_Tool) is installed.
 * Root or sudo access to the install machine.
