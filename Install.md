@@ -2,7 +2,7 @@
 ### Prerequisites
 * Advanced Package Tool is installed.
 * Root or sudo access to the install machine.
-* Latest version of Oracle Java SE Runtime Environment (JRE) 8. See Installing Oracle JRE on Debian or Ubuntu Systems.
+* Latest version of Oracle Java SE Runtime Environment (JRE) 8. See Installing Oracle [JRE](https://ru.wikipedia.org/wiki/Java_Runtime_Environment) on Debian or Ubuntu Systems.
 
 ### Steps to Install GateMonitor
 
