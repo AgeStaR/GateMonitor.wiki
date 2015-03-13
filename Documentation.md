@@ -18,7 +18,3 @@ WebSocket is a protocol which allows for communication between the client and th
 
 ## AngularJS frontend
 AngularJS is a structural framework for dynamic web apps. It lets you use [HTML](https://ru.wikipedia.org/wiki/HTML) as your template language and lets you extend HTML's syntax to express your application's components clearly and succinctly. Angular's data binding and dependency injection eliminate much of the code you would otherwise have to write. And it all happens within the browser, making it an ideal partner with any server technology.
-
-## С# Module
-Module uses basic C# libraries. 
-![](http://s020.radikal.ru/i723/1502/37/4e8615e5b519.jpg)
