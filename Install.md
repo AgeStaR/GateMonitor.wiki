@@ -18,8 +18,8 @@ Add the repository key to your aptitude trusted keys.
 
 Update deb repository:
 
-$ _sudo apt-get update_
+`$ _sudo apt-get update_`
 
 Intall GateMonitor:
 
-$ _sudo apt-get install GateMonitor_
+`$ _sudo apt-get install GateMonitor_`
