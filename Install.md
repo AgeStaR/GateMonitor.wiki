@@ -10,16 +10,16 @@ Check which version of Java is installed by running the following command in a t
 java -version
 Add the Our Community repository to the aptitude repository source list file (/etc/apt/sources.list).
 
-`_deb http://debian.project.com/community stable main_`
+`deb http://debian.project.com/community stable main`
 
 Add the repository key to your aptitude trusted keys.
 
-`$ _curl -L http://debian.project.com/debian/repo_key | sudo apt-key add -_`
+`$ curl -L http://debian.project.com/debian/repo_key | sudo apt-key add -`
 
 Update deb repository:
 
-`$ _sudo apt-get update_`
+`$ sudo apt-get update`
 
 Intall GateMonitor:
 
-`$ _sudo apt-get install GateMonitor_`
+`$ sudo apt-get install GateMonitor`
