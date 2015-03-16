@@ -10,7 +10,7 @@
 
 ## Libraries:
 
-[Jersey](https://jersey.java.net/)
+>[Jersey](https://jersey.java.net/)
 
 The Jersey RESTful Web Services framework is open source, production quality, framework for developing RESTful Web Services in Java.
 
