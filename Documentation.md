@@ -1,5 +1,5 @@
 ## Java backend Architecture and technologies
-> ![](![Java backend layers overview](http://i011.radikal.ru/1502/12/9269a4fce60c.png))
+> ![](![](http://i011.radikal.ru/1502/12/9269a4fce60c.png))
 >
 * the first layer is the [REST](https://ru.wikipedia.org/wiki/REST) support implemented with Jersey, has the role of a facade and delegates the logic to the business layer
 * the business layer is where the logic happens
