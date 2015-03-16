@@ -3,7 +3,9 @@
 > Layers overview
 * the first layer is the [REST](https://ru.wikipedia.org/wiki/REST) support implemented with Jersey, has the role of a facade and delegates the logic to the business layer
 * the business layer is where the logic happens
-* the data access layer is where the communcation with the pesistence storage takes place
+* the data access layer is where the communcation with the persistence storage takes place
+* Tomcat7 is a web container uses for managing the lifecircle of the web application
+* PostgreSQL database uses for long-term storing data 
 
 ## Libraries:
 
