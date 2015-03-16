@@ -14,14 +14,14 @@
 
 >The Jersey RESTful Web Services framework is open source, production quality, framework for developing >RESTful Web Services in Java.
 
-### [Spring](https://ru.wikipedia.org/wiki/Spring_Framework) 
-The Spring Framework provides a comprehensive programming and configuration model for modern Java-based enterprise applications - on any kind of deployment platform.
+[Spring](https://ru.wikipedia.org/wiki/Spring_Framework) 
 
-### [Hibernate](http://hibernate.org/)
-Hibernate an open source Java persistence framework project. Perform powerful object relational mapping and query databases using [HQL](http://www.tutorialspoint.com/hibernate/hibernate_query_language.htm) and SQL.
+>The Spring Framework provides a comprehensive programming and configuration model for modern Java-based >enterprise applications.
 
-### [WebSocket](https://ru.wikipedia.org/wiki/WebSocket)
-WebSocket is a protocol which allows for communication between the client and the server/endpoint using a single TCP connection. Sounds a bit like http doesn’t it? The advantage WebSocket has over [HTTP](https://ru.wikipedia.org/wiki/HTTP) is that the protocol is full-duplex (allows for simultaneous two-way communcation) and it’s header is much smaller than that of a HTTP header, allowing for more efficient communcation even over small packets of data.
+[Hibernate](http://hibernate.org/)
 
-## [AngularJS](https://angularjs.org/)
-AngularJS is a structural framework for dynamic web apps. It lets you use [HTML](https://ru.wikipedia.org/wiki/HTML) as your template language and lets you extend HTML's syntax to express your application's components clearly and succinctly. Angular's data binding and dependency injection eliminate much of the code you would otherwise have to write. And it all happens within the browser, making it an ideal partner with any server technology.
+>Hibernate an open source Java persistence framework project. Perform powerful object relational mapping >and query databases using [HQL](http://www.tutorialspoint.com/hibernate/hibernate_query_language.htm) >and SQL.
+
+
+[AngularJS](https://angularjs.org/)
+>AngularJS is a structural framework for dynamic web apps. It lets you use [HTML](https://ru.wikipedia.org/wiki/HTML) as your template language and lets you extend HTML's syntax to express your application's components clearly and succinctly. Angular's data binding and dependency injection eliminate much of the code you would otherwise have to write. And it all happens within the browser, making it an ideal partner with any server technology.
