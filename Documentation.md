@@ -6,7 +6,7 @@
 * the data access layer is where the communcation with the persistence storage takes place
 * Tomcat7 is a web container uses for managing the lifecircle of the web application
 * PostgreSQL database uses for long-term storing data 
-* Rest client sends HTTP requests to the first layer
+* REST client sends HTTP requests to the first layer
 
 ## Libraries:
 
@@ -24,4 +24,4 @@
 
 
 [AngularJS](https://angularjs.org/)
->AngularJS(Rest client) is a structural framework for dynamic web apps. It lets you use [HTML](https://ru.wikipedia.org/wiki/HTML) as your template language and lets you extend HTML's syntax to express your application's components clearly and succinctly. Angular's data binding and dependency injection eliminate much of the code you would otherwise have to write. And it all happens within the browser, making it an ideal partner with any server technology.
+>AngularJS(REST client) is a structural framework for dynamic web apps. It lets you use [HTML](https://ru.wikipedia.org/wiki/HTML) as your template language and lets you extend HTML's syntax to express your application's components clearly and succinctly. Angular's data binding and dependency injection eliminate much of the code you would otherwise have to write. And it all happens within the browser, making it an ideal partner with any server technology.
