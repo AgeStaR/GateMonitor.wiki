@@ -9,8 +9,7 @@
 Check which version of Java is installed by running the following command in a terminal window:
 java -version
 Add the Our Community repository to the aptitude repository source list file (/etc/apt/sources.list).
-
-`deb http://debian.project.com/community stable main`
+`$ echo "deb http://debian.project.com/community stable main" | sudo tee /etc/apt/sources.list.d/gatemonitor.sources.list`
 
 Add the repository key to your aptitude trusted keys.
 
