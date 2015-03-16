@@ -12,15 +12,15 @@
 
 [Jersey](https://jersey.java.net/)
 
->The Jersey RESTful Web Services framework is open source, production quality, framework for developing >RESTful Web Services in Java.
+>The Jersey RESTful Web Services framework is open source, production quality, framework for developing RESTful Web Services in Java.
 
 [Spring](https://ru.wikipedia.org/wiki/Spring_Framework) 
 
->The Spring Framework provides a comprehensive programming and configuration model for modern Java-based >enterprise applications.
+>The Spring Framework provides a comprehensive programming and configuration model for modern Java-based enterprise applications.
 
 [Hibernate](http://hibernate.org/)
 
->Hibernate an open source Java persistence framework project. Perform powerful object relational mapping >and query databases using [HQL](http://www.tutorialspoint.com/hibernate/hibernate_query_language.htm) >and SQL.
+>Hibernate an open source Java persistence framework project. Perform powerful object relational mapping and query databases using [HQL](http://www.tutorialspoint.com/hibernate/hibernate_query_language.htm) and SQL.
 
 
 [AngularJS](https://angularjs.org/)
