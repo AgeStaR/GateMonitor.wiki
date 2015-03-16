@@ -6,7 +6,7 @@
 * the data access layer is where the communcation with the persistence storage takes place
 * Tomcat7 is a web container uses for managing the lifecircle of the web application
 * PostgreSQL database uses for long-term storing data 
-* Rest client send http request to the first layer
+* Rest client sends HTTP request to the first layer
 
 ## Libraries:
 
